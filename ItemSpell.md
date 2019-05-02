@@ -11,14 +11,14 @@ Name|Type|Description
 ---|---|---
 ${ItemSpell}|[[ItemSpell]]|Top Level Object
 ${ItemSpell.SpellID}|[[integer]]|Get spell id this item uses
-${ItemSpell.RequiredLevel}|
-${ItemSpell.EffectType}|
-${ItemSpell.EffectiveCasterLevel}|
-${ItemSpell.MaxCharges}|
-${ItemSpell.CastTime}|
-${ItemSpell.TimerID}|
-${ItemSpell.RecastType}|
-${ItemSpell.ProcRate}|
-${ItemSpell.OtherName}|
-${ItemSpell.OtherID}|
+${ItemSpell.RequiredLevel}|[[integer]]|Required level to click item effect
+${ItemSpell.EffectType}|[[boolean]]|Is effect type activated?
+${ItemSpell.EffectiveCasterLevel}|[[integer]]|Effective caster level spell is casted at
+${ItemSpell.MaxCharges}|[[integer]]|Number of charges on item effect
+${ItemSpell.CastTime}|[[integer]]|Time to cast
+${ItemSpell.TimerID}|[[integer]]|Recast timer category ID
+${ItemSpell.RecastType}|[[integer]]|What type of recast
+${ItemSpell.ProcRate}|[[integer]]|Chance to proc
+${ItemSpell.OtherName}|[[string]]|Some kind of override
+${ItemSpell.OtherID}|[[integer]]|Description ID
 ${ItemSpell.Spell}|[[Spell]]|Get an item spell object
