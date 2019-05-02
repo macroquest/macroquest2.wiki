@@ -156,10 +156,10 @@ ${Spawn.FloorZ}
 ${Spawn.IsSummoned}	
 ${Spawn.TargetOfTarget}	
 ${Spawn.ActorDef}	
-${Spawn.DoTarget()}	
-${Spawn.DoFace()}	
-${Spawn.DoAssist()}	
-${Spawn.Target()}	
-${Spawn.Face()}	
-${Spawn.LeftClick()}	
-${Spawn.RightClick()}
+${Spawn.DoTarget}|[[method]] -> [[Spawn]]|target spawn, can chain as if spawn	
+${Spawn.DoFace}|[[method]] -> [[Spawn]]|request to face spawn, can chain as if spawn
+${Spawn.DoAssist}|[[method]] -> [[Spawn]]|request to assist spawn, can chain as if spawn
+${Spawn.Target}|[[method]]|request to target spawn (you should limit based on ${Spawn.Distance})	
+${Spawn.Face}|[[method]]|request to face spawn	
+${Spawn.LeftClick}|[[method]]|request to left click spawn	
+${Spawn.RightClick}|[[method]]|request to right click spawn
