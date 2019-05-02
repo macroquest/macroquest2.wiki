@@ -1,0 +1,1 @@
+String is a basic data type, returning an array of ascii-valid characters.
