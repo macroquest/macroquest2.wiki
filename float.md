@@ -1,0 +1,1 @@
+Float is a built in data type, allowing floating point precision (values with decimal places, such as 0.1)
