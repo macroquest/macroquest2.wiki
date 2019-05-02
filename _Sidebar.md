@@ -2,6 +2,7 @@
 * [[Buff]]
 * [[Character]]
 * [[Spawn]]
+* [[Spell]]
 
 **Data Types**
 * [[boolean]]
