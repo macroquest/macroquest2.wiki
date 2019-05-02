@@ -5,6 +5,8 @@ Requires: MQ2Main
 
 Inherits: None
 
+Similar: [[TargetBuff]]
+
 Name|Type|Description
 ---|---|---
 ${Buff}|[[Buff]]|Top Level Object
