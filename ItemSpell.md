@@ -12,7 +12,7 @@ Name|Type|Description
 ${ItemSpell}|[[ItemSpell]]|Top Level Object
 ${ItemSpell.SpellID}|[[integer]]|Get spell id this item uses
 ${ItemSpell.RequiredLevel}|[[integer]]|Required level to click item effect
-${ItemSpell.EffectType}|[[boolean]]|Is effect type activated?
+${ItemSpell.EffectType}|[[boolean]]|TRUE: activated, FALSE: passive effect
 ${ItemSpell.EffectiveCasterLevel}|[[integer]]|Effective caster level spell is casted at
 ${ItemSpell.MaxCharges}|[[integer]]|Number of charges on item effect
 ${ItemSpell.CastTime}|[[integer]]|Time to cast
