@@ -28,7 +28,7 @@ ${Spawn.Heading}|[[float]]|Spawn's current looking direction
 ${Spawn.Speed}|[[float]]|Spawn's velocity
 ${Spawn.Levitating}|[[boolean]]|Is spawn levitating?
 ${Spawn.Sneaking}|[[boolean]]|Is spawn using the sneaking ability?
-${Spawn.HeadingTo}|[[
+${Spawn.HeadingTo}|
 ${Spawn.Light}	
 ${Spawn.Body}	
 ${Spawn.State}	
