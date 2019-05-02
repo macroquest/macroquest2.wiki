@@ -24,4 +24,4 @@ ${Buff.CountersDisease}|
 ${Buff.CountersPoison}|
 ${Buff.CountersCurse}|
 ${Buff.CountersCorruption}|
-${Buff.Remove()}|
+${Buff.Remove()}|[[method]]|Attempt to remove buff
