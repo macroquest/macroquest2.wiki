@@ -167,7 +167,7 @@ ${Item.Worn}|[[ItemSpell]]|Get worn item spell object
 ${Item.Focus}|[[ItemSpell]]|Get focus effect item spell object
 ${Item.Scroll}|[[ItemSpell]]|Get scroll item spell object
 ${Item.Focus2}|[[ItemSpell]]|Get focus2 effect item spell object
-${Item.Mount}|[[ItemSpell]]Get mount item spell object
+${Item.Mount}|[[ItemSpell]]|Get mount item spell object
 ${Item.Illusion}|[[ItemSpell]]|Get illusion item spell object
 ${Item.Familiar}|[[ItemSpell]]|Get familiar item spell object
 ${Item.CanUse}|
