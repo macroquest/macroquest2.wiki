@@ -18,9 +18,9 @@ ${Me.MaxHPs}|[[integer]]|Character's max possible hitpoints
 ${Me.HPRegen}|[[integer]]|Character's current hitpoint regeneration rate
 ${Me.PctHPs}|[[integer]]|Character's percent health, ranging from -100 to 100 (0 or lower is dead/purple)
 ${Me.CurrentMana}|[[integer]]|Character's current mana
-${Me.MaxMana}|[[integer]]Character's max possible mana
-${Me.ManaRegen}|[[integer]]Character's current mana regeneration rate
-${Me.PctMana}|[[integer]]Character's percent mana, ranging from 0 to 100
+${Me.MaxMana}|[[integer]]|Character's max possible mana
+${Me.ManaRegen}|[[integer]]|Character's current mana regeneration rate
+${Me.PctMana}|[[integer]]|Character's percent mana, ranging from 0 to 100
 ${Me.Buff}|[[Buff]]|Character's current buffs
 ${Me.Song}|[[Song]]|Character's current songs
 ${Me.Book}|
