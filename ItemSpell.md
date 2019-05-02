@@ -1,4 +1,4 @@
-ItemSpell is used by items for clicked and worn spell effects, extending a spell for data related to item/spell relations
+ItemSpell is used by items for clicked and worn spell effects, extending a spell for item/spell relationships
 *** 
 
 Requires: MQ2Main
