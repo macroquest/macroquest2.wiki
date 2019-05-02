@@ -273,7 +273,7 @@ ${Me.Feared}|
 ${Me.Silenced}|
 ${Me.Invulnerable}|
 ${Me.Dotted}|
-${Me.Stand()}|
-${Me.Sit()}|
-${Me.Dismount()}|
-${Me.StopCast()}|
+${Me.Stand}|[[method]]|Request player to stand up
+${Me.Sit}|[[method]]|Request player to sit down
+${Me.Dismount}|[[method]]|Request for player to stop riding a mount
+${Me.StopCast}|[[method]]|Request player to stop casting a spell
