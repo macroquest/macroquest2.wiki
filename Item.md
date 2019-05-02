@@ -5,7 +5,7 @@ Requires: MQ2Main
 
 Inherits: None
 
-Similar: None
+Similar: [[ItemSpell]]
 
 Name|Type|Description
 ---|---|---
