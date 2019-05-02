@@ -1,6 +1,7 @@
 **Top Level Objects**
 * [[Buff]]
 * [[Character]]
+* [[Item]]
 * [[Spawn]]
 * [[Spell]]
 
