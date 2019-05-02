@@ -3,9 +3,7 @@ Spawn represents entities found inside Everquest, such as mobs and player charac
 
 Requires: MQ2Main
 
-Parent: None
-
-Children: [[Character]]
+Inherits: None
 
 |Name|Type|Description|
 |---|---|---|
