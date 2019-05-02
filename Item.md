@@ -161,15 +161,15 @@ ${Item.ContentSize}|
 ${Item.Open}|
 ${Item.NoTrade}|
 ${Item.AugSlot}|
-${Item.Clicky}|
-${Item.Proc}|
-${Item.Worn}|
-${Item.Focus}|
-${Item.Scroll}|
-${Item.Focus2}|
-${Item.Mount}|
-${Item.Illusion}|
-${Item.Familiar}|
+${Item.Clicky}|[[ItemSpell]]|Get clicky item spell object
+${Item.Proc}|[[ItemSpell]]|Get proc item spell object
+${Item.Worn}|[[ItemSpell]]|Get worn item spell object
+${Item.Focus}|[[ItemSpell]]|Get focus effect item spell object
+${Item.Scroll}|[[ItemSpell]]|Get scroll item spell object
+${Item.Focus2}|[[ItemSpell]]|Get focus2 effect item spell object
+${Item.Mount}|[[ItemSpell]]Get mount item spell object
+${Item.Illusion}|[[ItemSpell]]|Get illusion item spell object
+${Item.Familiar}|[[ItemSpell]]|Get familiar item spell object
 ${Item.CanUse}|
 ${Item.LoreEquipped}|
 ${Item.Luck}|
