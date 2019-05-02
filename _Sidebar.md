@@ -1,4 +1,6 @@
 **Top Level Objects**
+* [[Buff]]
+* [[Character]]
 * [[Spawn]]
 
 **Data Types**
