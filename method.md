@@ -1,0 +1,1 @@
+A method is call to a function or action, typically found in objects
