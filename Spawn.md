@@ -1,4 +1,4 @@
-Spawn is the parent of Character and mob
+Spawn represents entities found inside Everquest, such as mobs and player characters
 *** 
 
 Requires: MQ2Main
