@@ -1,7 +1,10 @@
 Spawn is the parent of Character and mob
 *** 
+
 Requires: MQ2Main
+
 Parent: None
+
 Children: [[Character]]
 
 |Name|Type|Description|
