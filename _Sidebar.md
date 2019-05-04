@@ -4,6 +4,7 @@
 * [[Item]]
 * [[Spawn]]
 * [[Spell]]
+* [[NetBotsClient]]
 
 **Data Types**
 * [[boolean]]
