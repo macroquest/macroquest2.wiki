@@ -2,9 +2,9 @@
 * [[Buff]]
 * [[Character]]
 * [[Item]]
+* [[NetBotsClient]]
 * [[Spawn]]
 * [[Spell]]
-* [[NetBotsClient]]
 
 **Data Types**
 * [[boolean]]
