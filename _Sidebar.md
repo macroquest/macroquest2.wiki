@@ -5,6 +5,7 @@
 * [[NetBotsClient]]
 * [[Spawn]]
 * [[Spell]]
+* [[Raid]]
 
 **Data Types**
 * [[boolean]]
