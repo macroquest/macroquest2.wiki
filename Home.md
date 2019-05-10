@@ -1,2 +1,2 @@
-Welcome to the macroquest2 wiki!
----
+Top Level Objects that are commmonly used are on the right sidebar.
+This is primarily used as a quick reference of ${MacroQuest} variables.
