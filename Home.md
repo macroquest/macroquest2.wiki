@@ -1,2 +1,7 @@
-Top Level Objects that are commmonly used are on the right sidebar.
+# MacroQuest Scripting Wiki
+
 This is primarily used as a quick reference of ${MacroQuest} variables.
+
+popular sections can be found on the right sidebar.
+
+use search to find less common
