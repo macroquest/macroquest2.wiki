@@ -1,5 +1,6 @@
 **Top Level Objects**
 * [[Buff]]
+* [[Corpse]]
 * [[Character]]
 * [[Item]]
 * [[NetBotsClient]]
