@@ -8,19 +8,19 @@ Inherits: [[Spawn]]
 Name|Type|Description
 ---|---|---
 ${Me}|[[Character]]|Top Level Object
-${Me.Exp}|[[integer]]|Percent of Experience character has in level
+${Me.Exp}|[[int]]|Percent of Experience character has in level
 ${Me.Spawn}|[[Spawn]]|Returns Spawn object of character
-${Me.Dar}|[[integer]]|Damage (and Spell) absorption rating
-${Me.AAExp}|[[integer]]|Percent of AA Experience character has in level
-${Me.AAPoints}|[[integer]]|Number of AA Points character has
-${Me.CurrentHPs}|[[integer]]|Character's Current number of hitpoints
-${Me.MaxHPs}|[[integer]]|Character's max possible hitpoints
-${Me.HPRegen}|[[integer]]|Character's current hitpoint regeneration rate
-${Me.PctHPs}|[[integer]]|Character's percent health, ranging from -100 to 100 (0 or lower is dead/purple)
-${Me.CurrentMana}|[[integer]]|Character's current mana
-${Me.MaxMana}|[[integer]]|Character's max possible mana
-${Me.ManaRegen}|[[integer]]|Character's current mana regeneration rate
-${Me.PctMana}|[[integer]]|Character's percent mana, ranging from 0 to 100
+${Me.Dar}|[[int]]|Damage (and Spell) absorption rating
+${Me.AAExp}|[[int]]|Percent of AA Experience character has in level
+${Me.AAPoints}|[[int]]|Number of AA Points character has
+${Me.CurrentHPs}|[[int]]|Character's Current number of hitpoints
+${Me.MaxHPs}|[[int]]|Character's max possible hitpoints
+${Me.HPRegen}|[[int]]|Character's current hitpoint regeneration rate
+${Me.PctHPs}|[[int]]|Character's percent health, ranging from -100 to 100 (0 or lower is dead/purple)
+${Me.CurrentMana}|[[int]]|Character's current mana
+${Me.MaxMana}|[[int]]|Character's max possible mana
+${Me.ManaRegen}|[[int]]|Character's current mana regeneration rate
+${Me.PctMana}|[[int]]|Character's percent mana, ranging from 0 to 100
 ${Me.Buff}|[[Buff]]|Character's current buffs
 ${Me.Song}|[[Song]]|Character's current songs
 ${Me.Book}|
