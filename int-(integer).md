@@ -1,1 +1,0 @@
-Basic data type, integer is a numeric value ranging from -2147483648 to 2147483647
