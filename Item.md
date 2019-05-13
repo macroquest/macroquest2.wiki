@@ -10,7 +10,7 @@ Similar: [[ItemSpell]]
 Name|Type|Description
 ---|---|---
 ${Item}|[[Item]]|Top Level Object
-${Item.ID}|[[integer]]|Get item ID
+${Item.ID}|[[int]]|Get item ID
 ${Item.Name}|[[string]]|Get item name
 ${Item.Lore}|
 ${Item.NoDrop}|
