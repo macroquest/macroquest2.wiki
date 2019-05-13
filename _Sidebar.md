@@ -6,6 +6,7 @@
 * [[NetBotsClient]]
 * [[Spawn]]
 * [[Spell]]
+* [[Song]]
 * [[Raid]]
 
 **Data Types**
