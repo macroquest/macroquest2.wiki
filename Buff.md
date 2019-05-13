@@ -1,4 +1,4 @@
-Buff represent's a spawn's buffs.
+Buff represent's a spawn's buffs. ${Me.Buff} can be used to get current character's buffs. You can also get a Target's buffs, but there's a delay before the information populates
 *** 
 
 Requires: MQ2Main
