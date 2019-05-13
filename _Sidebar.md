@@ -8,6 +8,7 @@
 * [[Spell]]
 * [[Song]]
 * [[Raid]]
+* [[Zone]]
 
 **Data Types**
 * [[argb]]
