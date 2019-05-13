@@ -9,8 +9,8 @@ Similar: [[TargetBuff]]
 
 Name|Type|Description
 ---|---|---
-${Buff}|[[Buff]]|Top Level Object
-${Buff[*any*]}|[[Buff]]|Search for buff matching string name or integer id
+${Me.Buff}|[[Buff]]|Top Level Object
+${Me.Buff[*any*]}|[[Buff]]|Search for buff matching string name or integer id
 ${Buff.Address}|
 ${Buff.ID}|[[int]]|Buff index
 ${Buff.Level}|
