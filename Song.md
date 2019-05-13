@@ -22,4 +22,4 @@ ${Song.CountersDisease}|
 ${Song.CountersPoison}|
 ${Song.CountersCurse}|
 ${Song.CountersCorruption}|
-${Song.Remove()}|[[method]]|Attempt to remove song
+${Song.Remove}|[[method]]|Attempt to remove song
