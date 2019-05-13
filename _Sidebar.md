@@ -9,8 +9,13 @@
 * [[Raid]]
 
 **Data Types**
-* [[boolean]]
+* [[argb]]
+* [[byte]]
+* [[bool]]
+* [[double]]
 * [[float]]
-* [[integer]]
+* [[int]]
+* [[int64]]
 * [[string]]
-
+* [[ticks]]
+* [[timestamp]]
