@@ -1,0 +1,1 @@
+Boolean is a built in data type, with options TRUE or FALSE
