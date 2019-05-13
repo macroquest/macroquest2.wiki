@@ -4,10 +4,10 @@
 * [[Character]]
 * [[Item]]
 * [[NetBotsClient]]
+* [[Raid]]
 * [[Spawn]]
 * [[Spell]]
 * [[Song]]
-* [[Raid]]
 * [[Zone]]
 
 **Data Types**
